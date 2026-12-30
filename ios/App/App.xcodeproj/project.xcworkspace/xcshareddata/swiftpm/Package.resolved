@@ -1,13 +1,22 @@
 {
-  "originHash" : "cd9570ce3a2b73e044e360fcd6015cc0af572135c5475599cf6f326c90289153",
+  "originHash" : "313ecbfb57e82af11901032eb61093d5591a3fd35d65140bc1c0be53b195d5b2",
   "pins" : [
     {
       "identity" : "capacitor-swift-pm",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ionic-team/capacitor-swift-pm.git",
       "state" : {
-        "revision" : "596259033e94829dffc552a40e7129262122995e",
-        "version" : "8.0.0"
+        "revision" : "569aa206ea1f05715ee02dadd70301c969b3fe38",
+        "version" : "8.7.2"
+      }
+    },
+    {
+      "identity" : "ion-ios-camera",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ionic-team/ion-ios-camera.git",
+      "state" : {
+        "revision" : "ad80650aee77e08b5f14e711f7a281d3fb8421b5",
+        "version" : "2.0.2"
       }
     },
     {
@@ -15,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ionic-team/ion-ios-filesystem.git",
       "state" : {
-        "revision" : "dd9052cfb55b70771d04deb427f94e19ea31c372",
-        "version" : "1.0.1"
+        "revision" : "549c18ad9d9bb70d05df37cc3f6f7aa7f5d0ee52",
+        "version" : "2.0.1"
       }
     }
   ],
